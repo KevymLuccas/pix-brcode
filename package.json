@@ -1,0 +1,60 @@
+{
+  "name": "pix-brcode",
+  "version": "1.0.0",
+  "description": "Gera e lê payloads Pix \"copia e cola\" (BR Code / EMV QRCPS-MPM) com CRC16, validação de chaves e zero dependências.",
+  "keywords": [
+    "pix",
+    "brcode",
+    "br-code",
+    "qrcode",
+    "copia-e-cola",
+    "emv",
+    "crc16",
+    "banco-central",
+    "pagamento",
+    "brasil"
+  ],
+  "license": "MIT",
+  "author": "Kevym Luccas",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KevymLuccas/pix-brcode.git"
+  },
+  "homepage": "https://github.com/KevymLuccas/pix-brcode#readme",
+  "bugs": {
+    "url": "https://github.com/KevymLuccas/pix-brcode/issues"
+  },
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "pix-brcode": "dist/bin.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepare": "npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.0",
+    "pix-utils": "^2.8.2",
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.12"
+  }
+}
