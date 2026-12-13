@@ -5,6 +5,8 @@
 Gere e leia payloads **Pix "copia e cola"** (BR Code) em TypeScript — com CRC16 correto, validação de chaves
 e **zero dependências**.
 
+<p align="center"><img src="docs/terminal.png" alt="pix-brcode rodando no terminal" width="90%"></p>
+
 ```ts
 gerarPix({ chave: 'teste@exemplo.com.br', nome: 'Loja Exemplo', cidade: 'São Paulo', valor: 10.5 });
 // '00020126420014br.gov.bcb.pix0120teste@exemplo.com.br520400005303986540510.505802BR5912Loja Exemplo6009Sao Paulo62070503***63044B25'
